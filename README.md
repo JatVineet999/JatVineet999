@@ -1,10 +1,8 @@
 <h2>Hi, I'm Vineet Kumar Pilania 👋</h2>
 
-Full Stack Software Engineer from Delhi, India, with 2+ years of experience building **SaaS platforms on AWS** and **production LLM systems** with .NET, Node.js and Vue.js.
+I'm a full stack software engineer in Delhi, India. For the past 2+ years I've been building SaaS products on AWS with .NET, Node.js and Vue.js, and lately a lot of LLM features that run in production.
 
-I work remotely for **MentoMind**, a US-based, multi-tenant EdTech platform for SAT, ACT and PSAT prep used by 500+ customers. I own features end to end there: Vue.js screens, .NET and Node.js APIs, serverless AWS backends, and the CI/CD that ships them. Most of my work is on serverless architecture, REST API design and distributed data processing.
-
-Some results from that work: LLM document processing **over 70% faster**, dashboards from **about 90 seconds to near-instant**, and **white-label SaaS for 500+ customers**.
+I work remotely for **MentoMind**, a US-based EdTech platform for SAT, ACT and PSAT prep with 500+ customers. A feature I pick up usually goes through my hands from the Vue.js screen down to the serverless backend on AWS, and out through the CI/CD pipeline.
 
 ### What I've built at MentoMind
 
@@ -16,7 +14,7 @@ Some results from that work: LLM document processing **over 70% faster**, dashbo
 - **Serverless analytics platform** (.NET, AWS Lambda, DynamoDB, S3) for cohort, engagement, failure and AI-cost insights. Compressed S3 snapshots, freshness-based caching and distributed refresh locks took dashboards from about 90 seconds to near-instant.
 - **30+ REST API endpoints** in .NET for a course-design platform: courses, topic hierarchies, question banks, problem sets and a full-length test builder that creates sections automatically.
 - **Config-driven test-accommodation engine** across .NET, Python and Vue.js, with a shared resolver for per-course extended time. I traced 502 timeouts through CloudWatch logs and fixed them by batching DynamoDB reads.
-- **Production reporting Lambdas** for account health, score improvement and license usage, turned into tiered sales target lists.
+- **Production reporting Lambdas** for account health, score improvement and license usage. I turned their results into tiered sales target lists for win-back and first-purchase outreach.
 
 **SaaS platform and DevOps**
 - **White-label capabilities** for a platform serving 500+ customers, across Vue.js, .NET, Stripe webhooks and AWS Lambda: custom branding, domains, subscriptions, tenant-level permissions and event-driven onboarding through DynamoDB Streams.
@@ -26,9 +24,15 @@ Some results from that work: LLM document processing **over 70% faster**, dashbo
 - **Automated post-test PDF score reports** on AWS Lambda, with ECharts charts of performance by difficulty, content domain and time, rendered in each customer's brand theme.
 - **GA4 and Google Tag Manager product analytics** for an AI video-generation app (Nuxt, TypeScript): the full funnel from acquisition to playback and signup, per-tenant tracking for white-label customers, and filtering of sensitive data.
 
-That work lives in private company repositories under my work account, **[@pilaniaVineet](https://github.com/pilaniaVineet)**. This account has my personal projects.
+The code for all of this is in private company repositories, so you won't find it here. My commit activity is on my work account, [@pilaniaVineet](https://github.com/pilaniaVineet). This account is for my personal projects.
 
-**Before MentoMind:** Full Stack Developer at Tezo (formerly Technovert), Hyderabad, building Angular interfaces and ASP.NET Web API services with SQL Server and Entity Framework. Optimized data-retrieval paths to cut retrieval time by 50%. B.Tech in Computer Science and Engineering from KIIT.
+### Before MentoMind
+
+I was a full stack developer at Tezo (formerly Technovert) in Hyderabad, where I built Angular interfaces and ASP.NET Web API services on SQL Server and Entity Framework. Reworking the data-retrieval paths there cut retrieval time by 50%.
+
+### Education
+
+B.Tech in Computer Science and Engineering, KIIT (2020 to 2024)
 
 ### Tech I work with
 
