@@ -2,7 +2,7 @@
 
 I'm a full stack software engineer in Delhi, India. For the past 2+ years I've been building SaaS products on AWS with .NET, Node.js and Vue.js, and lately a lot of LLM features that run in production.
 
-I work remotely for **MentoMind**, a US-based EdTech platform for SAT, ACT and PSAT prep with 500+ customers. A feature I pick up usually goes through my hands from the Vue.js screen down to the serverless backend on AWS, and out through the CI/CD pipeline.
+I work remotely for **Innotrail (MentoMind)**, a US-based EdTech platform for SAT, ACT and PSAT prep with 500+ customers. A feature I pick up usually goes through my hands from the Vue.js screen down to the serverless backend on AWS, and out through the CI/CD pipeline.
 
 ### What I've built at MentoMind
 
