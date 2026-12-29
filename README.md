@@ -28,7 +28,7 @@ The code for all of this is in private company repositories, so you won't find i
 
 ### Before MentoMind
 
-I was a full stack developer at Tezo (formerly Technovert) in Hyderabad, where I built Angular interfaces and ASP.NET Web API services on SQL Server and Entity Framework. Reworking the data-retrieval paths there cut retrieval time by 50%.
+I was a full stack developer at Tezo (formerly Technovert) in Hyderabad, where I built Angular interfaces and ASP.NET Web API services on SQL Server and Entity Framework.
 
 ### Education
 
