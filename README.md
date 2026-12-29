@@ -12,7 +12,7 @@
 
 - 💬 Ask me about **Vanilla.js, C, C#( C sharp), C++, Java & Python**
 
-- 📫 How to reach me **pilaniavineeet@gmail.com**
+- 📫 How to reach me **pilaniavineet@gmail.com**
 
 
 - ⚡ Fun fact **My dream vacation is going to Catalonia and riding in a hot air balloon.**
